@@ -76,6 +76,21 @@ I build fast, responsive and SEO-friendly websites and web applications with **R
 
 ---
 
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+| <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/master/images/quickdraw-default.png" width="140" alt="Quickdraw" /> | <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/master/images/yolo-default.png" width="140" alt="YOLO" /> | <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/master/images/galaxy-brain-default.png" width="140" alt="Galaxy Brain" /> |
+| :---: | :---: | :---: |
+| **⚡ Quickdraw** | **🚀 YOLO** | **🧠 Galaxy Brain** |
+| Closed an issue in 5 min | Merged a PR without review | 2 accepted answers |
+
+*🦈 Pull Shark (2 PRs merged) and 🤝 Pair Extraordinaire (co-authored merged PR) — steps done, badges pending on GitHub profile.*
+
+</div>
+
+---
+
 ## 🏆 Featured Projects
 
 | Project | What it is | Live |
