@@ -2,6 +2,8 @@
 
 <div align="center">
 
+<img src="siam-panjabi.jpg" alt="SP Siam Ahmed" width="220" />
+
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=600&lines=Full+Stack+Web+Developer;React+%7C+Next.js+%7C+Firebase;Building+Modern+Websites+for+Bangladesh;Founder+%26+CEO%2C+Nlith+Agency)](https://git.io/typing-svg)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=spiamahmed69&color=7c3aed&style=flat-square)
