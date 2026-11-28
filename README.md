@@ -68,9 +68,7 @@ I build fast, responsive and SEO-friendly websites and web applications with **R
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=spiamahmed69&theme=radical&hide_border=true)
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=spiamahmed69&theme=radical&no-frame=true&margin-w=4)
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=spiamahmed69&theme=react-dark&hide_border=true)
+![Contribution Chart](https://ghchart.rshah.org/7c3aed/spiamahmed69)
 
 </div>
 
